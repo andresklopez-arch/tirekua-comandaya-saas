@@ -1,0 +1,54 @@
+{
+  "id": "./",
+  "name": "Tirekua · ComandaYa SaaS",
+  "short_name": "Tirekua",
+  "description": "Plataforma SaaS Multi-Tenant de menú digital, comandas en vivo, alertas instantáneas y cuenta abierta sin tickets para cafeterías y restaurantes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "background_color": "#FAF9F6",
+  "theme_color": "#1E293B",
+  "orientation": "any",
+  "categories": ["business", "food", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Inicio Plataforma",
+      "short_name": "Inicio",
+      "description": "Abrir catálogo de establecimientos Tirekua",
+      "url": "./"
+    },
+    {
+      "name": "Panel Maestro ALR",
+      "short_name": "Master",
+      "description": "Administrar licencias y clientes",
+      "url": "./?vista=master"
+    }
+  ]
+}

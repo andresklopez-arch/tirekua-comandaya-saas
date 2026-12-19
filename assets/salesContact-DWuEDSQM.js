@@ -1,0 +1,1 @@
+import{d as e,u as t}from"./index-Ci-nl_Kg.js";var n=`https://www.brainbranding.com.mx`;function r(r){return t?e(t,r):n}export{r as t};
