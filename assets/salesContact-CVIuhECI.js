@@ -1,0 +1,1 @@
+import{d as e,u as t}from"./index-Bgt9Zja4.js";var n=`527712339238`;function r(r){return e(t||n,r)}export{r as t};
